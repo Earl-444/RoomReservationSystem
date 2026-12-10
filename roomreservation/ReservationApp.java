@@ -32,7 +32,7 @@ public class ReservationApp {
             } else if (choice == 2) {
                 reserveRoom();
             } else if (choice == 0) {
-                System.out.println("Thank you for using the app chu chu chu!");
+                System.out.println("Thank you for using the app AraAykoHh!");
             } else {
                 System.out.println("Please choose 1, 2, or 0.");
             }
