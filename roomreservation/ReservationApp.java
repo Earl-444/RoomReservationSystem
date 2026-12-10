@@ -40,7 +40,6 @@ public class ReservationApp {
             System.out.println();
         }
 
-        input.close();
     }
 
     static void viewRooms() {
