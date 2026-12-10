@@ -14,7 +14,7 @@ public abstract class Room implements Reservable {
         this.roomType = roomType;
         this.capacity = capacity;
         this.ratePerNight = ratePerNight;
-        this.status = "vacant";
+        this.status = "Vacant";
         this.guestName = "";
 
     }
@@ -39,7 +39,7 @@ public abstract class Room implements Reservable {
         return status;
     }
 
-    public String getGuesName() {
+    public String getGuestName() {
         return guestName;
     }
 
