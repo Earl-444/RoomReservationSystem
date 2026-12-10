@@ -16,3 +16,7 @@ Features
 - Reject invalid room numbers, already-reserved rooms, blank guest names, guest counts outside room capacity, and invalid night counts.
 - Calculate the reservation cost using the room's overridden `computeCost` method.
 - Keep a room marked as reserved for the remainder of the program run.
+
+Run Instructions
+
+-You need Java JDK 8 or later.
