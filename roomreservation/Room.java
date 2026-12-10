@@ -47,6 +47,21 @@ public abstract class Room implements Reservable {
         this.guestName = guestName == null ? "" : guestName.trim();
     }
 
+    public static boolean isValidName(String name) {
+        if (name == null || name.length() <= 4) {
+            return false;
+        }
+
+        for (int i = 0; i < name.length(); i++) {
+            char c = name.charAt(i);
+            if (!Character.isLetter(c) && c != ' ') {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
     public abstract double computeCost(int nights);
 
     @Override
